@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Params</title>
+</head>
+
+<body>
+    <h1>Questa è una pagina parametrica</h1>
+    <p>Questa pagina viene visualizzata quando l'indirizzo indica la rotta: /params seguito dalla query name e il suo
+        valore</p>
+    <p th:text=" ${name} + ' sono le ore: ' + ${time} " />
+</body>
+
+</html>
